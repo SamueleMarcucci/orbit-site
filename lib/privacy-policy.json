@@ -1,10 +1,10 @@
 {
-  "version": "2026-10-02",
+  "version": "2026-12-10",
   "sections": [
     {
       "title": "Last updated",
       "paragraphs": [
-        "October 2, 2026. Live Orbit is an iOS app provided by Apps Made Better LLC, a Texas company. Legal and privacy contact: founder@appsmadebetter.com."
+        "December 10, 2026. Live Orbit is an iOS app provided by Apps Made Better LLC, a Texas company. Legal and privacy contact: founder@appsmadebetter.com."
       ]
     },
     {
@@ -36,7 +36,11 @@
         "Analytics and diagnostics are optional and off unless you choose to enable them in Settings. Your choice is separate from accepting the Terms of Use, and paid features do not require analytics consent. You can withdraw consent at any time in Settings; collection is disabled immediately and queued unsent crash reports are deleted.",
         "Basic usage counts are controlled separately in Settings when the service is available. They summarize feature use, foreground session duration ranges, and loading outcomes without an installation identifier or individual activity history. Existing analytics opt-outs are preserved. Unsent counters remain on this device for up to seven days. Short-lived random report receipts prevent duplicate counting and are retained for up to ten days; aggregate totals are retained for up to ninety days. Turning sharing off discards unsent reports. These aggregate reports go to Live Orbit and are not forwarded to Google Analytics. Network providers process connection metadata to deliver requests and prevent abuse.",
         "Basic usage counts are enabled by default when the service is available, except where you have previously turned analytics off. You can turn Basic Usage Counts off in Settings. Extended aggregate insights require both Basic Usage Counts and Share Analytics & Diagnostics. These can include locally calculated active-installation and return milestones, permission categories, performance ranges, and purchase-flow outcomes. Active installations are estimates, not unique people.",
+        "Cloudflare processes these reports for Live Orbit. We store daily totals in Cloudflare D1. Once at least 20 reports contribute to the same category, build environment and UTC day, we also send updated totals to Cloudflare Workers Analytics Engine. Each update includes the reporting day, build environment, metric, category, total and number of contributing reports. Cloudflare records the time of the update and keeps these summaries for three months. Several reports can come from the same installation.",
+        "For private charts, Live Orbit also copies qualifying daily totals into Cloudflare Workers Logs. Each copy is kept for up to seven days. The chart job runs on a schedule with request logging disabled. It contains the day, build environment, metric, category, aggregate total and number of reports.",
+        "The usage summaries in Cloudflare do not include an account, installation identifier, session identifier, search text, location or IP address. We use them to understand app usage and improve Live Orbit. Turning off Basic Usage Counts in Settings stops new reports. Reports already in transit may still arrive. We cannot isolate an individual contribution from a combined total. For privacy questions or requests, contact founder@appsmadebetter.com.",
         "When you enable analytics and diagnostics, Live Orbit uses Firebase Analytics, Crashlytics, and Performance Monitoring to understand product interaction, crashes, non-fatal errors, launch and network performance, and app health. Firebase may process app instance identifiers, device and OS information, product interaction events, crash logs, performance traces, and diagnostic metadata. Live Orbit does not use this to create a public account.",
+        "When you enable Share Analytics & Diagnostics, Firebase may associate an app instance identifier with product interactions, information about searches, crash data and performance data. We use this information to understand how the app works and improve reliability. We do not use it for cross-company advertising tracking.",
         "Product interaction events may include feature use, permission state, hashed search categories, and free or Pro entitlement state. Some diagnostic and performance events may also be recorded as analytics events.",
         "Live Orbit does not use IDFA, show an AppTrackingTransparency prompt, include in-app ad placements, or integrate marketing email in the app. If advertising, marketing, tracking, data broker integrations, or materially different backend services are added later, Live Orbit's App Store privacy answers and this policy should be updated."
       ]

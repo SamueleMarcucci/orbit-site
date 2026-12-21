@@ -17,7 +17,7 @@ export default function PrivacyPage() {
       <header>
         <Link href="/" prefetch={false}>Live Orbit</Link>
         <h1>Privacy</h1>
-        <p>Live Orbit is an iOS-only satellite watching app from Apps Made Better LLC. No account is required.</p>
+        <p>Live Orbit is a satellite watching app from Apps Made Better LLC. No account is required.</p>
       </header>
 
       <div className="minimal-ledger">

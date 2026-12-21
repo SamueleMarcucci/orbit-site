@@ -1,0 +1,92 @@
+{
+  "version": "2026-12-20",
+  "sections": [
+    {
+      "title": "Last updated",
+      "paragraphs": [
+        "December 20, 2026. These terms apply to Live Orbit, provided by Apps Made Better LLC, a Texas company. Contact: founder@appsmadebetter.com."
+      ]
+    },
+    {
+      "title": "Use of Live Orbit",
+      "paragraphs": [
+        "By choosing Agree and Continue, you accept these Terms of Use and the Privacy Policy. You can use Live Orbit without sharing usage statistics.",
+        "Live Orbit is for satellite watching, education, planning, and general space exploration. You are responsible for how you use the app and for following applicable laws where you live.",
+        "Do not misuse the app, interfere with its services, attempt to bypass access controls, send abusive support messages, or submit content that is unlawful, harmful, or violates another person's rights."
+      ]
+    },
+    {
+      "title": "Subscriptions, trials, cancellation, and refunds",
+      "paragraphs": [
+        "Live Orbit Pro may be offered with monthly and yearly iOS subscriptions. Apple shows final localized prices, taxes, eligibility, billing periods, and purchase terms before purchase.",
+        "Live Orbit Pro purchases are billed by Apple through the App Store. Apps Made Better LLC does not process App Store payments or refunds directly. Refund eligibility and refund requests are handled by Apple under Apple's App Store policies and applicable law.",
+        "If Apple shows a free trial, that trial converts to a paid auto-renewing subscription unless you cancel before the trial ends.",
+        "Subscriptions renew automatically unless canceled through Apple Account or App Store subscription settings. Cancellation stops future renewal. Canceling may not automatically refund a past or current charge."
+      ]
+    },
+    {
+      "title": "Device, outdoor, and AR safety",
+      "paragraphs": [
+        "Live Orbit uses features such as camera, AR, graphics, motion sensors, location, notifications, and network activity. These features may increase battery use, device temperature, data usage, or resource usage.",
+        "You are responsible for using the app safely. Stop using Live Orbit if your device becomes hot, unstable, low on battery, or unsafe to operate.",
+        "Stay aware of your surroundings. Do not use AR, camera, sky-viewing, or notification features while driving, walking in unsafe areas, operating equipment, or anywhere distraction could cause harm.",
+        "To the maximum extent allowed by law, Live Orbit is not responsible for device overheating, battery drain, data charges, interruption, or device performance issues."
+      ]
+    },
+    {
+      "title": "Safety and accuracy",
+      "paragraphs": [
+        "Satellite positions, passes, visibility estimates, AR alignment, launch and reentry information, collision-related context, news, and Orbit Intelligence are estimates or summaries from public or third-party sources.",
+        "YOUR USE OF THIS REAL TIME WEATHER GUIDANCE APPLICATION OR WEBSITE IS AT YOUR SOLE RISK. WEATHER DATA MAY NOT BE ACCURATE.",
+        "This information may be delayed, incomplete, stale, inaccurate, or unavailable. Live Orbit is not for navigation, aviation, marine use, emergency decisions, satellite operation, collision avoidance, safety-critical decisions, or professional reliance."
+      ]
+    },
+    {
+      "title": "AI-assisted and source-backed information",
+      "paragraphs": [
+        "Orbit Intelligence and some summaries are enabled for Live Orbit Pro users and may be generated or refined using AI-assisted systems or backend services.",
+        "AI-assisted content is informational only. It may be incomplete, inaccurate, or outdated and is not for navigation, safety, satellite operations, collision avoidance, emergency use, or professional reliance. Where sources or dates are shown, use them to verify important information."
+      ]
+    },
+    {
+      "title": "Local data and support submissions",
+      "paragraphs": [
+        "Most saved app data is local to your device, including favorites, watchlists, recent searches, alerts, sessions, preferences, and caches. You can clear local data in Settings.",
+        "If you send a support report, privacy request, diagnostic report, or email, Apps Made Better LLC may use the submission to respond, troubleshoot, improve Live Orbit, and meet legal obligations."
+      ]
+    },
+    {
+      "title": "Third-party services and data sources",
+      "paragraphs": [
+        "Live Orbit relies on Apple, Firebase/Google, Cloudflare, OpenAI, satellite, weather, launch, news, and other third-party services and data providers.",
+        "News publishers retain their rights in their articles and marks. Live Orbit displays publisher-supplied RSS titles and short excerpts and directs you to the publisher for the full story. Live Orbit shows news images only when the source record provides compatible reuse rights and attribution metadata.",
+        "Organization names, logos, wordmarks and website icons belong to their respective owners. Their appearance in Live Orbit does not imply affiliation, sponsorship or endorsement.",
+        "Search and model pages use these marks to identify organizations. See Organization Artwork in Credits & Data Sources for details.",
+        "Live Orbit is not responsible for third-party outages, inaccuracies, delays, rate limits, data-source changes, licensing changes, policy changes, or unavailable third-party services."
+      ]
+    },
+    {
+      "title": "No warranties",
+      "paragraphs": [
+        "Live Orbit is provided \"as is\" and \"as available.\" To the extent allowed by law, Apps Made Better LLC disclaims implied warranties, including merchantability, fitness for a particular purpose, and non-infringement.",
+        "Apps Made Better LLC does not guarantee that Live Orbit will be uninterrupted, error-free, accurate, current, secure, compatible with every device or configuration, or available at all times.",
+        "Some jurisdictions do not allow certain warranty limitations, so some limitations may not apply to you."
+      ]
+    },
+    {
+      "title": "Limitation of liability",
+      "paragraphs": [
+        "To the maximum extent permitted by law, Apps Made Better LLC will not be liable for indirect, incidental, consequential, special, exemplary, or punitive damages; loss of data; loss of use; device issues; subscription interruption; data charges; battery drain; overheating; third-party service failures; or inaccurate satellite, AI, or data-source information.",
+        "To the maximum extent permitted by law, Apps Made Better LLC's total liability for Live Orbit will not exceed the greater of the amount you paid to Live Orbit in the 12 months before the claim or $100.",
+        "Some jurisdictions do not allow certain limitations, so some limitations may not apply. Nothing in these Terms excludes liability where legally prohibited, including intentional misconduct, gross negligence, or non-waivable consumer rights."
+      ]
+    },
+    {
+      "title": "Governing law",
+      "paragraphs": [
+        "These terms are governed by the laws of the State of Texas, United States, without regard to conflict-of-law rules.",
+        "Unless applicable consumer law requires a different forum, disputes related to Live Orbit will be handled in the state or federal courts located in Texas. Nothing in these terms limits non-waivable rights or protections you may have under applicable law."
+      ]
+    }
+  ]
+}
